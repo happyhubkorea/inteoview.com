@@ -1,0 +1,8 @@
+{
+  "name": "inteoview.com",
+  "description": "A vibrant digital sanctuary for preserving your most joyful moments. Capture text, photos, and voice notes to build a personal archive of happiness, enhanced with AI-driven sentiment reflections.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
